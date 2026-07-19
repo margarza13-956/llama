@@ -42,6 +42,8 @@ We are also providing downloads on [Hugging Face](https://huggingface.co/meta-ll
 
 You can follow the steps below to quickly get up and running with Llama 2 models. These steps will let you run quick inference locally. For more examples, see the [Llama 2 cookbook repository](https://github.com/facebookresearch/llama-recipes). 
 
+> Running on Android? See [docs/termux-installation.md](docs/termux-installation.md) for installing Termux and setting up this repository on-device.
+
 1. In a conda env with PyTorch / CUDA available clone and download this repository.
 
 2. In the top-level directory run:
